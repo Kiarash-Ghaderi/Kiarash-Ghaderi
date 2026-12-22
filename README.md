@@ -233,20 +233,18 @@ Remote · September 2022 – September 2023
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/Kiarash-Ghaderi">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&include_all_commits=true&hide=issues,contribs&rank_icon=github&custom_title=GitHub%20Stats&bg_color=ffffff&title_color=0f172a&text_color=475569&icon_color=0f766e&border_color=e2e8f0&border_radius=12&hide_border=false"
-      alt="GitHub Stats"
-    />
-  </a>
-  <a href="https://github.com/Kiarash-Ghaderi">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&layout=compact&langs_count=6&card_width=420&custom_title=Most%20Used%20Languages&bg_color=ffffff&title_color=0f172a&text_color=475569&border_color=e2e8f0&border_radius=12&hide_border=false"
-      alt="Most Used Languages"
-    />
-  </a>
+  <img
+    width="49%"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&hide=prs,issues,contribs&title_color=0891b2&text_color=334155&icon_color=ec4899&bg_color=ffffff&hide_border=true"
+    alt="Kiarash's GitHub Stats"
+  />
+  <img
+    width="49%"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&langs_count=10&layout=compact&title_color=0891b2&text_color=334155&icon_color=ec4899&bg_color=ffffff&hide_border=true&locale=en&custom_title=Most%20Used%20Languages"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
