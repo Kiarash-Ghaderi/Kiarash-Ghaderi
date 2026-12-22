@@ -234,10 +234,18 @@ Remote · September 2022 – September 2023
 
 <p align="center">
   <a href="https://github.com/Kiarash-Ghaderi">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&rank_icon=github&bg_color=ffffff&title_color=111827&text_color=4b5563&icon_color=2563eb&border_color=e5e7eb&hide_border=false" />
+    <img
+      width="49%"
+      src="https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&include_all_commits=true&hide=issues,contribs&rank_icon=github&custom_title=GitHub%20Stats&bg_color=ffffff&title_color=0f172a&text_color=475569&icon_color=0f766e&border_color=e2e8f0&border_radius=12&hide_border=false"
+      alt="GitHub Stats"
+    />
   </a>
   <a href="https://github.com/Kiarash-Ghaderi">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&layout=compact&langs_count=8&card_width=400&bg_color=ffffff&title_color=111827&text_color=4b5563&border_color=e5e7eb&hide_border=false" />
+    <img
+      width="49%"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&layout=compact&langs_count=6&card_width=420&custom_title=Most%20Used%20Languages&bg_color=ffffff&title_color=0f172a&text_color=475569&border_color=e2e8f0&border_radius=12&hide_border=false"
+      alt="Most Used Languages"
+    />
   </a>
 </p>
 
