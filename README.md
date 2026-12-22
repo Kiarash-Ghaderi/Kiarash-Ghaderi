@@ -232,11 +232,14 @@ Remote · September 2022 – September 2023
 
 ## 📊 GitHub Statistics
 
-![Kiarash's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&hide=prs,issues,contribs&title_color=0891b2&text_color=ffffff&icon_color=ec4899&bg_color=22272e&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kiarash-Ghaderi&stroke=ffffff&background=22272e&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=ec4899&bg_color=22272e&hide_border=true&locale=en&custom_title=Top%20Languages)
+<p align="center">
+  <a href="https://github.com/Kiarash-Ghaderi">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&rank_icon=github&bg_color=ffffff&title_color=111827&text_color=4b5563&icon_color=2563eb&border_color=e5e7eb&hide_border=false" />
+  </a>
+  <a href="https://github.com/Kiarash-Ghaderi">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&layout=compact&langs_count=8&card_width=400&bg_color=ffffff&title_color=111827&text_color=4b5563&border_color=e5e7eb&hide_border=false" />
+  </a>
+</p>
 
 ---
 
