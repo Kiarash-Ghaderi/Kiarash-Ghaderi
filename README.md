@@ -39,71 +39,58 @@ Azad University, Isfahan (Khorasgan) Branch, Iran
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
+**Languages**
 
-- Python
-- JavaScript
-- PHP
-- HTML5
-- CSS3
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
 
-**AI & Machine Learning**
+**AI / Research**
 
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Large Language Models
-- LoRA & QLoRA
-- Explainable AI
+![NLP](https://img.shields.io/badge/NLP-5A67D8?style=flat)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat)
+![Explainable AI](https://img.shields.io/badge/Explainable_AI-008B8B?style=flat)
+![Pyserini](https://img.shields.io/badge/Pyserini-2F6F9F?style=flat)
+![Anserini](https://img.shields.io/badge/Anserini-4682B4?style=flat)
 
-**Information Retrieval**
+**Frontend**
 
-- Pyserini
-- Anserini
-- Neural Information Retrieval
-- Semantic Search
-- Apache Lucene
-- BM25
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+![Gulp](https://img.shields.io/badge/Gulp-CF4647?style=flat&logo=gulp&logoColor=white)
+![Pug](https://img.shields.io/badge/Pug-A86454?style=flat&logo=pug&logoColor=white)
+![AJAX](https://img.shields.io/badge/AJAX-0078D4?style=flat)
 
-**Frontend Development**
+**Backend & Databases**
 
-- Sass
-- Tailwind CSS
-- Bootstrap
-- jQuery
-- AJAX
-- Gulp.js
-- Pug.js
-- UI/UX Design
-
-**Backend Development**
-
-- Node.js
-- Express.js
-- RESTful APIs
-- ORM
-
-**Databases**
-
-- PostgreSQL
-- SQL
-- JSON
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
 
 **CMS & Platforms**
 
-- WordPress
-- Elementor
-- WordPress Theme & Plugin Development
-- Shopify
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat&logo=elementor&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
 
 **Tools**
 
-- Git & GitHub
-- Postman
-- Figma
-- Adobe XD
-- PhpStorm
-- Visual Studio Code
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=flat&logo=adobexd&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![PhpStorm](https://img.shields.io/badge/PhpStorm-000000?style=flat&logo=phpstorm&logoColor=white)
 
 ---
 
