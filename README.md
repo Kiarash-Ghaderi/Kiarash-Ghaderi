@@ -238,7 +238,6 @@ Remote · September 2022 – September 2023
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=ec4899&bg_color=22272e&hide_border=true&locale=en&custom_title=Top%20Languages)
 
-
 ---
 
 *Bridging Artificial Intelligence Research and Software Engineering through research, experimentation, and open-source collaboration.*
