@@ -232,7 +232,17 @@ Remote · September 2022 – September 2023
 
 ## 📊 GitHub Statistics
 
-<!-- Keep your existing GitHub statistics and contribution graph here. -->
+<div align="center">
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Kiarash-Ghaderi&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
