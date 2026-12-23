@@ -59,24 +59,3 @@ Expected Graduation: June 2027
 
 Open to international Web Development opportunities and relocation to Germany and Canada.
 ---
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    width="49%"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=Kiarash-Ghaderi&show_icons=true&hide=prs,issues,contribs&title_color=0891b2&text_color=334155&icon_color=ec4899&bg_color=ffffff&hide_border=true"
-    alt="Kiarash's GitHub Stats"
-  />
-  <img
-    width="49%"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiarash-Ghaderi&langs_count=10&layout=compact&title_color=0891b2&text_color=334155&icon_color=ec4899&bg_color=ffffff&hide_border=true&locale=en&custom_title=Most%20Used%20Languages"
-    alt="Most Used Languages"
-  />
-</p>
-
----
-
-*Bridging Artificial Intelligence Research and Software Engineering through research, experimentation, and open-source collaboration.*
